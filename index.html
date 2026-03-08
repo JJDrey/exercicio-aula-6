@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício Aula 6</title><!--exercicio fazer cadastro de professores com materias, escolaridade, idade, turno-->
+</head>
+<body>
+    <article>
+<header>
+<h1>Exercício Aula 6</h1>
+</header>
+<form action=""><!--action seria caso estivesse usando linguagem java, essa espaço seria usado para enviar isso para um servidor-->
+                <label for="nome">Nome: </label><!--label é o campo ao lado de onde será digitado. Esse especifico é para campo Nome-->
+                <input type="text" id="nome" name="nome" required><!--o campo required torna o campo obrigatório-->
+                <br>
+                <label for="email">E-mail: </label><!--campo email-->
+                <input type="email" id="email" name="email"required>
+                <br>
+                <label for="idade">Idade: </label><!--campo telefone-->
+                <input type="number" id="number" name="number"required> 
+                <br>
+                <label for="materia">Para qual matéria esta se candidatando? </label>
+                <select name="materia" id="materia"><!--tag para multiplas opções em caixinha-->
+                    <option value="matematica">Matemática </option>
+                    <option value="portugues">Português </option>
+                    <option value="biologia">Biologia </option>
+                    <option value="ciencias">Ciências </option>
+                    <option value="historia">História </option>
+                    <option value="geografia">Geografia </option>
+                    <option value="artes">Artes </option>
+                </select>
+                <br>
+                <label for="turno">Qual/quais turno/s está disponível? </label>
+                <select name="turno" id="turno"><!--tag para multiplas opções em caixinha-->
+                    <option value="manha">Manhã </option>
+                    <option value="manha/tarde">Manhã e Tarde </option>
+                    <option value="manha/tarde/noite">Manhã, Tarde e Noite </option>
+                    <option value="manha/noite">Manhã e Noite </option>
+                    <option value="tarde">Tarde </option>
+                    <option value="tarde/noite">Tarde e Noite </option>
+                    <option value="noite">Noite </option>
+                </select>
+                <br>
+                <label for="escolaridade">Nível de Escolaridade: </label>
+                <select name="escolaridade" id="escolaridade"><!--tag para multiplas opções em caixinha-->
+                    <option value="superior">Ensino Superior Completo </option>
+                    <option value="cursando mestrado">Cursando Mestrado </option>
+                    <option value="mestrado">Mestrado Completo</option>
+                    <option value="cursando doutorado">Cursando Doutourado </option>
+                    <option value="doutorado">Doutorado Completo </option>
+                </select>
+                <label for="descricao">Descrição sobre você: </label>
+                <textarea name="descricao" id="descricao" cols="200" rows="10"required></textarea><!--Área de texto. Cols é tamanho de coluna, rows, linhas-->
+                <br>            
+                
+
+                
+
+            </form>
+    </article>
+
+
+</body>
+</html>
